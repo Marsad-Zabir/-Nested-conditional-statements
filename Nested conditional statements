@@ -1,0 +1,56 @@
+'''medical_cause=input("Did you have any medical cause Y or N: ")
+atten=int(input("Enter your attendance: "))
+if medical_cause=="Y":
+    print("You are allowed")
+else:
+    if atten>=75:
+        print("allowed")
+    else:
+        print("Not allowed")
+unit=int(input("Please enter the number of units you consume: "))
+if unit>=50:
+    tax=40
+    unit_price=unit*3.60
+    total_ammount=unit+tax
+    print(f"Electricity Bill: {total_ammount}")
+elif unit>50 and unit<=100:
+    tax=60
+    unit_price=unit*5.60
+    total_ammount=unit+tax
+    print(f"Electricity Bill: {total_ammount}")
+elif unit>100 and unit<=180:
+    tax=80
+    unit_price=unit*7.60
+    total_ammount=unit+tax
+    print(f"Electricity Bill: {total_ammount}")
+elif unit>180 and unit<=250:
+    tax=60
+    unit_price=unit*8.60
+    total_ammount=unit+tax
+    print(f"Electricity Bill: {total_ammount}")
+else:
+    print("Wrong input")'''
+print("Select your ride: ")
+print("1.Bike")
+print("2.Car")
+choice=int(input("Enter your choice: "))
+if( choice==1):
+    print("What type of bike: ")
+    print("1.Skotty\n")
+    print("2.Scooter\n")
+    choice2=int(input("Enter your choice: "))
+    if choice2==1:
+        print("You have selected scooty")
+    else:
+        print("You have selected scooter")
+elif( choice==2):
+    print("What type of car: ")
+    print("1.Sedan\n")
+    print("2.SUV\n")
+    choice3=int(input("Enter your choice: "))
+    if choice3==1:
+        print("You have selected Sedan")
+    else:
+        print("You have selected SUV")
+else:
+    print("Wrong choice")
